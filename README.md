@@ -13,8 +13,6 @@
 
 ## Watch the demo
 
-[![46-second M1 OverClocking Lab demo showing Power, Eco, Custom, the menu bar gauge, GPU restoration, thermal history and Optimize](Media/README/Demo.gif)](https://raw.githubusercontent.com/Krrish2004/M1-OverClocking-Lab/main/Media/M1-OverClocking-Lab.mp4)
-
 [Download MP4 · 1080p](https://raw.githubusercontent.com/Krrish2004/M1-OverClocking-Lab/main/Media/M1-OverClocking-Lab.mp4) · [View the recording on GitHub](Media/M1-OverClocking-Lab.mp4)
 
 The demo uses automated navigation and live measurements. The profile shots preview the controls. The GPU-only sequence shows a real **10 W** limit and restoration to **19.74 W**. Optimize found no new settings to apply. The installer wait is shortened.
