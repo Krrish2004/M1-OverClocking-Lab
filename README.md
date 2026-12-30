@@ -10,7 +10,7 @@
 
 **M1 OverClocking Lab** puts CPU, GPU and battery temperatures in the macOS menu bar. Open the blue M1 dial to check GPU power draw, review a profile or restore your previous power settings.
 
-[Latest release](https://github.com/Krrish2004/M1-OverClocking-Lab/releases/latest) · [DMG checksum](Releases/SHA256SUMS) · [Apache 2.0](LICENSE)
+[Latest release](https://github.com/Krrish2004/M1-OverClocking-Lab/releases/latest) · [DMG checksum](Releases/SHA256SUMS) · [PKG checksum](https://github.com/Krrish2004/M1-OverClocking-Lab/releases/download/v0.1.0/M1-OverClocking-Lab.pkg.sha256) · [Apache 2.0](LICENSE)
 
 ## Watch the demo
 
@@ -36,6 +36,20 @@ The app is ad-hoc signed and unnotarized. It uses private macOS interfaces and h
 | **Quit Completely** · ⌥⌘Q | Stops monitoring and requests restoration. To verify the result first, choose **Restore now** in the dashboard and check the live values. |
 
 Allow macOS notifications to receive profile status updates while the app runs. Thermal cutoffs remain active in the background.
+
+<details>
+<summary><strong>Get the installer from GitHub Packages</strong></summary>
+
+The [public package](https://github.com/users/Krrish2004/packages/container/package/m1-overclocking-lab) contains the same macOS installer and SHA-256 checksum as the release. It is an OCI artifact. Use [ORAS](https://oras.land/) in an empty folder to download and verify it.
+
+```sh
+oras pull ghcr.io/krrish2004/m1-overclocking-lab:0.1.0
+shasum -a 256 -c M1-OverClocking-Lab.pkg.sha256
+```
+
+Open `M1-OverClocking-Lab.pkg` in Finder to install. The `latest` tag also points to the current release.
+
+</details>
 
 ## Power profiles
 
