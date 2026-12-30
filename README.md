@@ -1,4 +1,4 @@
-[![M1 OverClocking Lab for the M1 MacBook Air. Watch the 46-second demo.](Media/README/Menu-Bar.png)](#watch-the-demo)
+[![M1 OverClocking Lab for the M1 MacBook Air. Watch the 46-second demo.](Media/README/Menu-Bar.png)](https://youtu.be/VxQJFwM2Ark)
 
 <p align="center">
   <strong><a href="https://github.com/Krrish2004/M1-OverClocking-Lab/releases/latest/download/M1-OverClocking-Lab.dmg">Download the DMG</a></strong>
@@ -8,7 +8,15 @@
   &nbsp; · &nbsp; <a href="#build-and-test">Build from source</a>
 </p>
 
-**M1 OverClocking Lab** puts CPU, GPU and battery temperatures in the macOS menu bar. Open the blue M1 dial to check GPU power draw, review a profile or restore your previous power settings.
+# M1 OverClocking Lab
+
+**How fast does your M1 MacBook Air cool down after a build?** Watch CPU, GPU and battery temperatures in the macOS menu bar. Open the dial for live clock speeds, GPU power draw and 60 seconds of temperature history.
+
+[▶ Watch the 46-second demo on YouTube](https://youtu.be/VxQJFwM2Ark) · [Try the cooldown calculator in your browser](https://verace-pvt-ltd.github.io/research-notes/m1-air.html#cooldown)
+
+Monitoring works without changing power settings. The experimental controls can request a GPU power limit. **Above-stock speeds remain unverified.**
+
+If the monitor helps you understand your Mac, **star this repository** to find it again.
 
 [Latest release](https://github.com/Krrish2004/M1-OverClocking-Lab/releases/latest) · [DMG checksum](Releases/SHA256SUMS) · [PKG checksum](https://github.com/Krrish2004/M1-OverClocking-Lab/releases/download/v0.1.0/M1-OverClocking-Lab.pkg.sha256) · [Apache 2.0](LICENSE)
 
@@ -17,6 +25,12 @@
 [Download MP4 · 1080p](https://raw.githubusercontent.com/Krrish2004/M1-OverClocking-Lab/main/Media/M1-OverClocking-Lab.mp4) · [View the recording on GitHub](Media/M1-OverClocking-Lab.mp4)
 
 The demo uses automated navigation and live measurements. The profile shots preview the controls. The GPU-only sequence shows a real **10 W** limit and restoration to **19.74 W**. Optimize found no new settings to apply. The installer wait is shortened.
+
+## Compare two workloads
+
+1. Leave power settings at their defaults. Choose one sensor, such as CPU temperature.
+2. Run a familiar task. Record the temperature when it ends and 30 seconds later using [History](Media/Screenshots/06-History.png).
+3. Repeat under similar conditions. [Compare the two temperature drops](https://verace-pvt-ltd.github.io/research-notes/m1-air.html#cooldown) alongside how long each task took.
 
 ## Get started
 
