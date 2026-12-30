@@ -2,6 +2,7 @@
 
 <p align="center">
   <strong><a href="https://github.com/Krrish2004/M1-OverClocking-Lab/releases/latest/download/M1-OverClocking-Lab.dmg">Download the DMG</a></strong>
+  &nbsp; · &nbsp; <a href="https://github.com/Krrish2004/M1-OverClocking-Lab/releases/download/v0.1.0/M1-OverClocking-Lab.pkg">Download the PKG</a>
   &nbsp; · &nbsp; <a href="#watch-the-demo">Watch the demo</a>
   &nbsp; · &nbsp; <a href="Media/Screenshots">All screenshots</a>
   &nbsp; · &nbsp; <a href="#build-and-test">Build from source</a>
@@ -9,7 +10,7 @@
 
 **M1 OverClocking Lab** puts CPU, GPU and battery temperatures in the macOS menu bar. Open the blue M1 dial to check GPU power draw, review a profile or restore your previous power settings.
 
-[Latest release](https://github.com/Krrish2004/M1-OverClocking-Lab/releases/latest) · [SHA-256 checksum](Releases/SHA256SUMS) · [Apache 2.0](LICENSE)
+[Latest release](https://github.com/Krrish2004/M1-OverClocking-Lab/releases/latest) · [DMG checksum](Releases/SHA256SUMS) · [Apache 2.0](LICENSE)
 
 ## Watch the demo
 
@@ -22,6 +23,8 @@ The demo uses automated navigation and live measurements. The profile shots prev
 1. Open the [disk image](https://github.com/Krrish2004/M1-OverClocking-Lab/releases/latest/download/M1-OverClocking-Lab.dmg) and drag **M1 OverClocking Lab** into **Applications**. Eject the disk and launch the installed app.
 2. Click the **M1 dial** in the menu bar. Choose **Open App** for the dashboard or select a profile to review its settings.
 3. Choose **Quit to Menu Bar** to hide the dashboard and Dock icon. Monitoring continues. Active power controls, tests and installer tasks keep running.
+
+The optional macOS installer is unsigned and unnotarized. It installs the app into `/Applications` without running Optimize. Choose **Quit Completely** before upgrading. Use either the PKG or the DMG to avoid duplicate copies.
 
 The app is ad-hoc signed and unnotarized. It uses private macOS interfaces and has been tested on the M1 MacBook Air. Compatibility with other Macs and macOS releases is unverified.
 

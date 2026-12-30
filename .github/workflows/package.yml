@@ -1,0 +1,41 @@
+name: Publish macOS installer
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  packages: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Krrish2004/M1-OverClocking-Lab'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      IMAGE: ghcr.io/krrish2004/m1-overclocking-lab
+      VERSION: 0.1.0
+      SHA256: db339768b7192de4564c5597364a118aedb4e8191026f4ec2c1be9cc2b077139
+    steps:
+      - uses: oras-project/setup-oras@7aaaa39a92a58d993bf61fb110ec1fe52ce4b965 # v2.0.5
+        with:
+          version: 1.5.0
+      - name: Verify published macOS package
+        run: |
+          curl -fsSL --retry 3 "https://github.com/$GITHUB_REPOSITORY/releases/download/v$VERSION/M1-OverClocking-Lab.pkg" -o M1-OverClocking-Lab.pkg
+          echo "$SHA256  M1-OverClocking-Lab.pkg" > M1-OverClocking-Lab.pkg.sha256
+          sha256sum -c M1-OverClocking-Lab.pkg.sha256
+      - name: Publish and verify OCI artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          echo "$GH_TOKEN" | oras login ghcr.io --username "$GITHUB_ACTOR" --password-stdin
+          trap 'oras logout ghcr.io' EXIT
+          oras push "$IMAGE:$VERSION" \
+            --artifact-type application/vnd.apple.installer.pkg \
+            --annotation "org.opencontainers.image.source=https://github.com/$GITHUB_REPOSITORY" \
+            --annotation "org.opencontainers.image.version=$VERSION" \
+            --annotation "org.opencontainers.image.licenses=Apache-2.0" \
+            --annotation "org.opencontainers.image.description=M1 OverClocking Lab for macOS arm64. Unsigned installer for /Applications. Pull with ORAS." \
+            M1-OverClocking-Lab.pkg:application/vnd.apple.installer.pkg \
+            M1-OverClocking-Lab.pkg.sha256:text/plain
+          oras pull "$IMAGE:$VERSION" -o verify
+          cmp M1-OverClocking-Lab.pkg verify/M1-OverClocking-Lab.pkg
+          oras tag "$IMAGE:$VERSION" latest
