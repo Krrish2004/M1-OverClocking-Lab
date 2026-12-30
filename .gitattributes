@@ -1,0 +1,5 @@
+Art/studio.html linguist-generated=true -whitespace
+*.sculta linguist-detectable=false
+*.dmg binary
+*.glb binary
+*.mp4 binary

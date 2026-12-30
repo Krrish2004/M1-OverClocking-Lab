@@ -1,0 +1,27 @@
+.DS_Store
+.build/
+.build.noindex/
+*.app/
+*.dmg
+!/Releases/M1 OverClocking Lab.dmg
+*.o
+*.log
+*.xcuserstate
+xcuserdata/
+.ia/
+.env
+.env.*
+*.p12
+*.key
+node_modules/
+.venv/
+__pycache__/
+Art/scene.js
+Art/badge.js
+Art/badge-bundle.js
+Art/Icon.png
+Art/*.glb.tmp
+Art/Dock/scene.js
+Art/Dock/studio.html
+Art/Dock/Dial.iconset/
+Art/Dock/[0-9]*.png
