@@ -1,8 +1,8 @@
-[![M1 OverClocking Lab for the M1 MacBook Air. Watch the 46-second demo.](Media/README/Menu-Bar.png)](Media/M1-OverClocking-Lab.mp4?raw=true)
+[![M1 OverClocking Lab for the M1 MacBook Air. Watch the 46-second demo.](Media/README/Menu-Bar.png)](#watch-the-demo)
 
 <p align="center">
   <strong><a href="https://github.com/Krrish2004/M1-OverClocking-Lab/releases/latest/download/M1-OverClocking-Lab.dmg">Download the DMG</a></strong>
-  &nbsp; · &nbsp; <a href="Media/M1-OverClocking-Lab.mp4?raw=true">Watch in 1080p</a>
+  &nbsp; · &nbsp; <a href="#watch-the-demo">Watch the demo</a>
   &nbsp; · &nbsp; <a href="Media/Screenshots">All screenshots</a>
   &nbsp; · &nbsp; <a href="#build-and-test">Build from source</a>
 </p>
@@ -10,6 +10,14 @@
 **M1 OverClocking Lab** puts CPU, GPU and battery temperatures in the macOS menu bar. Open the blue M1 dial to check GPU power draw, review a profile or restore your previous power settings.
 
 [Latest release](https://github.com/Krrish2004/M1-OverClocking-Lab/releases/latest) · [SHA-256 checksum](Releases/SHA256SUMS) · [Apache 2.0](LICENSE)
+
+## Watch the demo
+
+[![46-second M1 OverClocking Lab demo showing Power, Eco, Custom, the menu bar gauge, GPU restoration, thermal history and Optimize](Media/README/Demo.gif)](https://raw.githubusercontent.com/Krrish2004/M1-OverClocking-Lab/main/Media/M1-OverClocking-Lab.mp4)
+
+[Download MP4 · 1080p](https://raw.githubusercontent.com/Krrish2004/M1-OverClocking-Lab/main/Media/M1-OverClocking-Lab.mp4) · [View the recording on GitHub](Media/M1-OverClocking-Lab.mp4)
+
+The demo uses automated navigation and live measurements. The profile shots preview the controls. The GPU-only sequence shows a real **10 W** limit and restoration to **19.74 W**. Optimize found no new settings to apply. The installer wait is shortened.
 
 ## Get started
 
@@ -42,11 +50,7 @@ Select a profile, review all four controls, then choose **Apply settings**. Eco 
 
 CPU targets share an adaptive package budget. Actual speeds can differ from the targets. Independent E-core locking, above-stock clock speeds and battery savings remain unverified.
 
-## See it in action
-
-[![Animated tour of the profile controls, menu bar, GPU limit and temperature history](Media/README/Tour.gif)](Media/M1-OverClocking-Lab.mp4?raw=true)
-
-The [46-second demo](Media/M1-OverClocking-Lab.mp4?raw=true) uses automated navigation and live measurements. The profile shots preview the controls. The GPU-only sequence shows a real **10 W** limit and restoration to **19.74 W**. The Optimize run found no new settings to apply. The video shortens the installer wait.
+## Screenshots
 
 | [Dashboard](Media/Screenshots/01-Dashboard.png) | [Menu bar gauge](Media/Screenshots/03c-Menu-Bar.png) |
 | --- | --- |
